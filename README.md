@@ -58,6 +58,9 @@ picked. Above is the same panel drawn by three of them.
 
 ## Where it is
 
+**Resting for now.** No new chapters are being made at the moment; the plan is to pick the series up
+again later, and everything already out stays up to read.
+
 Nine series and fifteen chapters are out, read by family and friends on a phone web reader
 called Story Hearth. The reader is a static web app with shelves,
 per-series pages, reactions and notes, a "Who's who" for each story, a page for rating the art,
